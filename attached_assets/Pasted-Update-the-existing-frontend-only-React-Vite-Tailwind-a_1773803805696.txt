@@ -1,0 +1,361 @@
+Update the existing frontend-only React + Vite + Tailwind app called “LOL AI Experience Hub”.
+
+IMPORTANT:
+- Keep this as frontend only
+- Do not add backend
+- Do not add authentication
+- Do not add database
+- Do not add real AI APIs
+- Use mock data only
+- Preserve the existing design language: premium dark entertainment-tech UI with neon gradients, glassmorphism cards, smooth transitions, and pitch-ready visuals
+- Do not remove existing sections unless needed for better UX
+- The app should feel like a strategic AI product concept for a live entertainment company
+
+GOAL:
+Add 3 advanced strategic features that make the app feel smarter, more commercially valuable, and more CEO-ready:
+
+1. AI Show Designer
+2. Fan DNA Personalization Engine
+3. Post-Event Auto Content Machine
+
+These should feel like product innovations for a company in live entertainment, events, artist management, audience engagement, and sponsor partnerships.
+
+==================================================
+1) ADD NEW TAB: “Show Designer”
+==================================================
+
+Create a new tab in the main navigation/tab switcher called:
+- Show Designer
+
+Purpose:
+This section helps the company design better events before launch using AI-assisted strategic recommendations.
+
+UI STRUCTURE:
+Create a premium panel called:
+“Design Your Next Show”
+
+Add a stylish form with mock selectable inputs:
+- City
+- Audience Type
+- Event Theme
+- Ticket Price Range
+- Venue Size
+- Format Type
+
+Suggested values:
+City:
+- Kuala Lumpur
+- Singapore
+- Jakarta
+- Bangkok
+
+Audience Type:
+- Gen Z comedy fans
+- Corporate professionals
+- Premium entertainment audience
+- Mixed mainstream crowd
+- Young couples & friend groups
+
+Event Theme:
+- Stand-up Comedy
+- Musical Comedy
+- Creator-Led Live Experience
+- Comedy + Music Hybrid
+- Premium International Showcase
+
+Ticket Price Range:
+- RM80–120
+- RM120–180
+- RM180–300
+- RM300+
+
+Venue Size:
+- Intimate (300–500)
+- Mid-size (800–1500)
+- Large venue (2000+)
+
+Format Type:
+- Stand-up only
+- Crowd work format
+- Variety show
+- Music + comedy
+- Premium mixed lineup
+
+Add a “Generate Strategy” button.
+
+INTERACTION:
+When the user clicks “Generate Strategy”, simulate a short loading animation and then display a generated recommendation dashboard.
+
+OUTPUTS TO SHOW:
+A. Recommended Show Concept
+Example:
+“Interactive Comedy + Music Night for Urban Gen Z”
+
+B. Ideal Lineup Type
+Example:
+“Mix of one regional headliner, one rising local act, and one highly interactive opener”
+
+C. Pricing Strategy
+Example:
+“Core pricing at RM149 with VIP at RM249 to maximize accessibility while maintaining premium positioning”
+
+D. Demand Prediction
+Example:
+- High
+- Medium
+- Emerging
+Display as a badge with a confidence percentage
+
+E. Revenue Potential
+Example:
+- Strong
+- Moderate
+- Premium upside
+
+F. Audience Fit Summary
+Example:
+“This concept works well for socially driven audiences who value energy, shareable moments, and group experiences.”
+
+G. Risk Factors
+Example cards:
+- Lineup dependency
+- Price sensitivity
+- Venue mismatch risk
+
+H. AI Recommendation Summary
+Executive-style summary in a polished card:
+“This show concept has strong social traction potential in Kuala Lumpur, especially among Gen Z and group-based audiences. The strongest conversion angle is interactive entertainment with premium but accessible pricing.”
+
+VISUAL STYLE:
+- Use premium cards
+- Add icons
+- Add score bars / confidence meters
+- Make it feel like a futuristic strategy engine
+
+==================================================
+2) ADD NEW TAB OR SUBSECTION: “Fan DNA”
+==================================================
+
+Create a new tab or a major section under Fan Experience called:
+- Fan DNA
+
+Purpose:
+Show how AI builds audience profiles and personalizes recommendations, upsells, and marketing strategies.
+
+UI CONCEPT:
+This section should look like an AI personalization engine for live entertainment.
+
+Create a left-side user profile card with a mock fan persona.
+
+Example persona:
+Name: Sarah, 27
+Profile Type: Group Social Attendee
+Preferences:
+- Loves interactive comedy
+- Enjoys music-infused performances
+- Usually attends with friends
+- Budget: RM150–220
+- Prefers weekend evening events
+- Shares event content on Instagram and TikTok
+
+Then create analysis cards on the right:
+
+A. Event Match Score
+Show event cards with scores like:
+- Morgan Jay Live in Kuala Lumpur — 92%
+- International Comedy Weekend — 86%
+- LOL Music Sessions — 78%
+
+B. Recommended Add-ons
+Show personalized suggestions:
+- VIP fast-lane entry
+- Group booking package
+- Limited merch bundle
+- Meet & greet upgrade
+
+Each should include:
+- recommendation reason
+- likelihood to convert
+- best timing to present offer
+
+C. Best Marketing Channel
+Show:
+- TikTok
+- Instagram Stories
+- WhatsApp invite flow
+- Email follow-up
+
+D. Content Preference Summary
+Example:
+“This fan segment responds best to high-energy, socially shareable, short-form event content with personality-driven hooks.”
+
+E. Loyalty Potential
+Display:
+- First-time buyer
+- Repeatable fan
+- High-value VIP potential
+- Brand ambassador potential
+
+F. AI Segment Summary
+Example:
+“This audience persona is highly responsive to friend-group messaging, creator-led content, and VIP convenience bundles. Best conversion moment is 3–5 days before the event.”
+
+Add a button:
+- “View Another Persona”
+
+Cycle through 3–4 hardcoded personas when clicked.
+
+Suggested personas:
+- First-Time Comedy Fan
+- Premium VIP Buyer
+- Group Social Attendee
+- Repeat LOL Follower
+
+==================================================
+3) ADD NEW TAB: “Post-Event AI”
+==================================================
+
+Create a new tab called:
+- Post-Event AI
+
+Purpose:
+Show how AI extends event value after the show by generating content, insights, sponsor summaries, and follow-up assets.
+
+UI STRUCTURE:
+Create a main panel called:
+“Turn One Event Into Weeks of Content and Value”
+
+Add a mock event selector:
+- Big LOL Show Anniversary Night
+- Morgan Jay Live in Kuala Lumpur
+- International Comedy Weekend
+
+Then show a “Generate Assets” button.
+
+INTERACTION:
+On click, simulate loading and reveal generated post-event outputs.
+
+OUTPUT MODULES:
+
+A. AI Recap Summary
+Example:
+“A high-energy night with standout crowd interaction, strong social sharing moments, and excellent response to the headline act.”
+
+B. Top 5 Highlight Moments
+Display as timeline cards:
+- Biggest laugh moment
+- Most cheered performer
+- Audience surprise moment
+- Best visual/social moment
+- Strongest sponsor exposure moment
+
+C. Social Content Pack
+Show generated cards for:
+- Instagram recap caption
+- TikTok hook
+- LinkedIn-style event summary
+- Fan thank-you message
+- Press release snippet
+
+D. Sponsor Report Snapshot
+Show KPI cards:
+- Estimated impressions
+- Audience engagement rate
+- Branded interaction points
+- Sponsor recall score
+
+Add a summary:
+“The sponsor received strongest visibility during interactive crowd segments and branded photo moments.”
+
+E. Fan Follow-Up Suggestions
+Show recommended next steps:
+- Send priority pre-sale access
+- Promote similar upcoming shows
+- Offer merch follow-up
+- Trigger loyalty campaign
+
+F. AI Next Event Recommendation
+Example:
+“Based on audience reaction, the next high-fit concept is a hybrid crowd-work and music-format experience for returning social attendees.”
+
+STYLE:
+This section should feel premium, strategic, and immediately useful for both marketing and sponsors.
+
+==================================================
+4) UPDATE NAVIGATION
+==================================================
+
+Update the tab navigation so the app now includes:
+- Fan Experience
+- Team Studio
+- Insights
+- Show Designer
+- Fan DNA
+- Post-Event AI
+
+Make the navigation elegant, consistent, and easy to demo.
+
+==================================================
+5) ADD MOCK DATA FILES
+==================================================
+
+Create or update mock data files to include structured arrays/objects for:
+- showDesignerOptions
+- showDesignerOutputs
+- fanPersonas
+- fanMatchScores
+- personalizedAddOns
+- marketingChannels
+- loyaltyPotential
+- postEventAssets
+- highlightMoments
+- sponsorSnapshots
+- followUpSuggestions
+
+Keep the mock data clean and reusable.
+
+==================================================
+6) ADD INTERACTIONS
+==================================================
+
+Include the following frontend-only interactions:
+- Smooth tab switching
+- Fake loading states for “Generate Strategy” and “Generate Assets”
+- Persona switching for Fan DNA
+- Hover animations on all important cards
+- Small animated progress bars / score meters / confidence indicators
+- Subtle transitions and motion
+
+==================================================
+7) COPYWRITING STYLE
+==================================================
+
+All copy should sound:
+- smart
+- modern
+- commercially relevant
+- entertainment industry focused
+- premium
+- clear enough for a CEO demo
+
+Avoid sounding overly technical.
+
+==================================================
+8) DO NOT BREAK EXISTING APP
+==================================================
+
+Please preserve the current app structure and styling quality.
+Refactor only if needed to improve modularity.
+Do not downgrade the UI.
+Do not replace polished sections with generic admin layouts.
+
+==================================================
+9) DELIVERABLE
+==================================================
+
+Provide updated full frontend code, ready to run.
+Ensure all new sections are integrated cleanly.
+Keep code modular and readable.
+
+Also update the footer or small note to maintain:
+“Concept demo using mock data for presentation purposes only.”

@@ -62,8 +62,11 @@ Frontend-only React + Vite concept demo app called "LOL AI Experience Hub". A pr
   - `src/components/Tabs/FanExperience.tsx` — Event grid, AI matcher, chat, upsells
   - `src/components/Tabs/TeamStudio.tsx` — Marketing generator, sponsor ideas, campaign KPIs
   - `src/components/Tabs/Insights.tsx` — Sentiment, themes, AI summary, audience segments
+  - `src/components/Tabs/ShowDesigner.tsx` — AI event concept generator with demand prediction, revenue potential, risk factors
+  - `src/components/Tabs/FanDNA.tsx` — 4 fan personas with event match scores, add-on recommendations, channel effectiveness
+  - `src/components/Tabs/PostEventAI.tsx` — Post-event recap generator with highlights, social content packs, sponsor report, follow-up suggestions
   - `src/components/ui/GlassCard.tsx` — Reusable glassmorphism card component
-  - `src/lib/mockData.ts` — All mock data (events, recommendations, chat, marketing, sponsors, KPIs, sentiment, segments)
+  - `src/lib/mockData.ts` — All mock data (events, recommendations, chat, marketing, sponsors, KPIs, sentiment, segments, show designer options/outputs, fan personas, post-event data)
 - **Design**: Premium dark UI with purple/blue/pink gradient accents, glassmorphism cards
 - **Preview path**: `/`
 
