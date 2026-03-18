@@ -1,0 +1,13 @@
+packages:
+  "framer-motion": "For smooth tab transitions, hover effects, and entrance animations"
+  "recharts": "For the Campaign Performance Snapshot and Insights charts"
+  "lucide-react": "For beautiful consistent icons across the UI"
+
+images:
+  - path: "artifacts/lol-ai-hub/public/images/hero-bg.png"
+    description: "Abstract 3D neon gradient mesh in deep dark purple, electric blue, and hot pink on a black background, representing AI and live entertainment"
+    aspect_ratio: "16:9"
+
+notes:
+  - "This is a frontend-only mockup. All data is statically imported from mockData.ts"
+  - "Using Framer Motion for premium feel transitions"

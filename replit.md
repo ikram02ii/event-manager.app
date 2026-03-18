@@ -50,6 +50,23 @@ Every package extends `tsconfig.base.json` which sets `composite: true`. The roo
 
 ## Packages
 
+### `artifacts/lol-ai-hub` (`@workspace/lol-ai-hub`)
+
+Frontend-only React + Vite concept demo app called "LOL AI Experience Hub". A presentation-ready demo showcasing AI capabilities for a live entertainment company.
+
+- **Stack**: React, Vite, Tailwind CSS, Framer Motion, Recharts, Lucide React
+- **No backend** — all data comes from `src/lib/mockData.ts`
+- **Structure**:
+  - `src/pages/Home.tsx` — Main page with navbar, hero, tabbed sections, footer
+  - `src/components/Hero.tsx` — Hero section with gradient text and floating AI panel
+  - `src/components/Tabs/FanExperience.tsx` — Event grid, AI matcher, chat, upsells
+  - `src/components/Tabs/TeamStudio.tsx` — Marketing generator, sponsor ideas, campaign KPIs
+  - `src/components/Tabs/Insights.tsx` — Sentiment, themes, AI summary, audience segments
+  - `src/components/ui/GlassCard.tsx` — Reusable glassmorphism card component
+  - `src/lib/mockData.ts` — All mock data (events, recommendations, chat, marketing, sponsors, KPIs, sentiment, segments)
+- **Design**: Premium dark UI with purple/blue/pink gradient accents, glassmorphism cards
+- **Preview path**: `/`
+
 ### `artifacts/api-server` (`@workspace/api-server`)
 
 Express 5 API server. Routes live in `src/routes/` and use `@workspace/api-zod` for request and response validation and `@workspace/db` for persistence.

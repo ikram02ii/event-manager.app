@@ -1,0 +1,291 @@
+Build a frontend-only React app called “AMAST AI Experience Hub” for a meeting demo.
+
+IMPORTANT:
+- Frontend only
+- No backend
+- No authentication
+- No database
+- No API calls
+- Use mock JSON data only
+- Make it polished, modern, premium, and presentation-ready
+- The app should feel like a concept demo for a live entertainment company like LOL Asia
+- Focus on strong UI/UX and believable AI outputs
+- The goal is to impress a CEO in a short meeting
+
+TECH STACK:
+- React
+- Vite
+- Tailwind CSS
+- Use functional components
+- Keep code clean and modular
+- Use lucide-react icons if needed
+- Use simple reusable components
+- Responsive layout for desktop first, but still mobile-friendly
+
+APP NAME:
+LOL AI Experience Hub
+
+CORE IDEA:
+This is an AI concept demo showing how a live entertainment company can use AI for:
+1. Fan experience
+2. Event discovery
+3. Smart event Q&A
+4. VIP/package upsell
+5. Internal marketing content generation
+6. Sponsor activation ideas
+7. Audience sentiment insights
+
+DESIGN DIRECTION:
+- Premium dark UI
+- Black / charcoal background
+- Gradient accents with purple, electric blue, pink, and subtle neon vibes
+- Clean glassmorphism cards where appropriate
+- Modern entertainment-tech look
+- Large hero section
+- Beautiful cards, hover effects, soft shadows
+- Use a stylish font stack with strong headings
+- Make it look like a startup pitch demo, not an admin template
+
+APP STRUCTURE:
+Create a single-page app with a top navbar and tabbed sections.
+
+NAVBAR:
+- Logo text: LOL AI Experience Hub
+- Small subtitle: AI-powered fan engagement, marketing, and sponsor innovation
+- Buttons on right: “Fan Experience”, “Team Studio”, “Insights”
+
+HERO SECTION:
+- Big headline:
+  “Reimagining Live Entertainment with AI”
+- Subheadline:
+  “A concept demo showing how AI can elevate fan journeys, event marketing, and sponsor activations.”
+- Two CTA buttons:
+  1. Explore Fan Experience
+  2. Open Team Studio
+- Add a nice right-side visual card or floating mock panel stack
+
+SECTIONS / TABS:
+
+1) FAN EXPERIENCE TAB
+Purpose: show a fan-facing AI concierge
+
+Include these modules:
+
+A. Upcoming Events Carousel/Grid
+Use mock events like:
+- Big LOL Show Anniversary Night
+- Morgan Jay Live in Kuala Lumpur
+- International Comedy Weekend
+- LOL Music Sessions
+
+Each event card should show:
+- title
+- category
+- venue
+- date
+- price range
+- small tag like “Trending”, “Almost Sold Out”, “VIP Available”
+
+B. AI Event Matcher Card
+Create a panel where a mock user profile or prompt is shown:
+Example user prompt:
+“I like comedy, not too vulgar, budget under RM180, and I want a fun night out with friends.”
+
+Show AI recommended events with reasons:
+- Morgan Jay Live in Kuala Lumpur
+- International Comedy Weekend
+
+Include recommendation explanation chips like:
+- Interactive crowd work
+- Great for groups
+- Budget friendly
+- High audience energy
+
+C. Smart Event Q&A Chat UI
+Create a chat-style interface with mock messages:
+User asks:
+- Is there parking at the venue?
+- What time should I arrive?
+- Is this show suitable for first-time comedy fans?
+- Are VIP tickets worth it?
+
+AI responses should feel smart, warm, and entertainment-aware.
+Also include one upsell recommendation in chat such as:
+“VIP makes sense if you want faster entry and better seating.”
+
+D. Personalized Upsell Panel
+Cards for:
+- VIP upgrade
+- Meet & greet add-on
+- Merchandise bundle
+- Group booking package
+
+Each card should have:
+- title
+- short explanation
+- AI reason for recommendation
+- button like “Recommended for You”
+
+2) TEAM STUDIO TAB
+Purpose: show an internal tool for LOL Asia’s team
+
+Include these modules:
+
+A. AI Marketing Content Generator
+Design a clean control panel with mock form fields:
+- Event Name
+- Audience Type
+- Tone of Voice
+- Language
+- Platform
+
+Example selections:
+- Event: Morgan Jay Live in Kuala Lumpur
+- Audience: Gen Z comedy fans
+- Tone: playful / premium
+- Language: English + Malay
+- Platform: Instagram / TikTok / Email
+
+Then show generated outputs in nice cards:
+1. Instagram caption
+2. TikTok promo hook
+3. Email campaign subject line
+4. Sponsor pitch angle
+5. Short multilingual promo copy
+
+Make the content sound sharp, fun, and realistic.
+
+B. Sponsor Activation Idea Generator
+Create a panel showing sponsor categories:
+- Beverage
+- Telco
+- Lifestyle
+- Auto
+- Retail
+
+When one is selected, display AI-generated activation ideas such as:
+- AI Photo Booth Experience
+- Laugh Meter Challenge
+- QR Giveaway Game
+- Interactive Fan Content Wall
+- Branded Post-Show Recap Clips
+
+Each idea should have:
+- title
+- short description
+- sponsor benefit
+- audience impact
+- estimated engagement level badge
+
+C. Campaign Performance Snapshot
+Show a polished mock dashboard with KPI cards:
+- Content Engagement Rate
+- Ticket Conversion Lift
+- Sponsor Visibility Score
+- Audience Excitement Index
+
+Also include:
+- a simple mock bar chart or line chart made with plain divs/CSS or a simple chart library if easy
+- top-performing content format
+- best audience segment
+- AI-generated summary box
+
+Example AI summary:
+“Short-form vertical video outperformed static creatives by 3.2x. Group-focused messaging drove the strongest conversions among 23–34 urban audiences.”
+
+3) INSIGHTS TAB
+Purpose: show post-event intelligence
+
+Include these modules:
+
+A. Sentiment Overview
+Mock event: Big LOL Show Anniversary Night
+Display:
+- Positive sentiment %
+- Neutral %
+- Negative %
+
+B. Fan Reaction Themes
+Cards with themes:
+- Loved the lineup
+- Great crowd energy
+- Smooth entry process
+- Parking confusion
+- Wanted longer merch hours
+
+C. AI Summary Panel
+A clean executive-summary card:
+“What fans loved”
+“What to improve”
+“Suggested action for next event”
+
+D. Audience Segments
+Display mock personas like:
+- First-Time Comedy Fans
+- Premium VIP Buyers
+- Group Social Attendees
+- Repeat LOL Followers
+
+Show small percentages and preferred channels.
+
+MOCK DATA:
+Create a separate mockData.js or data file with structured arrays for:
+- events
+- recommendations
+- chat messages
+- marketing outputs
+- sponsor ideas
+- KPI data
+- sentiment data
+- audience segments
+
+COMPONENTS TO CREATE:
+- Navbar
+- HeroSection
+- TabSwitcher
+- EventCard
+- RecommendationCard
+- ChatWindow
+- UpsellCard
+- GeneratorPanel
+- OutputCard
+- KPIStatCard
+- InsightCard
+- AudienceSegmentCard
+- Footer
+
+INTERACTIONS:
+- Tabs should switch smoothly
+- Event cards should have hover animations
+- Sponsor category buttons can switch displayed ideas
+- Team Studio generator can simulate generation with a short fake loading animation
+- Buttons do not need real backend behavior, but should feel interactive
+- Add subtle motion and transitions throughout
+
+COPY STYLE:
+- Smart
+- Creative
+- Entertainment industry focused
+- CEO-friendly
+- Modern and commercially appealing
+- Not too technical
+
+DO NOT:
+- add login/signup
+- add real chat backend
+- add real AI integrations
+- add unnecessary complexity
+- use boring admin-dashboard styling
+
+DELIVERABLE:
+Provide full frontend code with:
+- clear file structure
+- all components
+- mock data
+- polished styling
+- ready to run in Replit
+
+Also include:
+1. a polished README with run instructions
+2. a short section in the UI footer saying:
+   “Concept demo using mock data for presentation purposes only.”
