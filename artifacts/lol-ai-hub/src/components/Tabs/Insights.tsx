@@ -16,7 +16,7 @@ export function Insights() {
           <div>
             <h2 className="text-xl font-bold text-white mb-2">Post-Event AI Executive Summary</h2>
             <p className="text-gray-300 leading-relaxed max-w-4xl">
-              "Big LOL Show Anniversary Night" was highly successful, achieving an overall <strong>78% positive sentiment</strong>. The integration of the new QR ticketing system eliminated queue bottlenecks, frequently mentioned in social chatter. However, VIP patrons expected longer merchandise access hours post-show.
+              "Big PSC Show Anniversary Night" was highly successful, achieving an overall <strong>78% positive sentiment</strong>. The integration of the new QR ticketing system eliminated queue bottlenecks, frequently mentioned in social chatter. However, VIP patrons expected longer merchandise access hours post-show.
             </p>
             <div className="mt-4 flex gap-4">
               <span className="text-sm px-3 py-1 bg-green-500/20 text-green-400 rounded-full border border-green-500/30">Action: Extend merch operations by 45 mins</span>

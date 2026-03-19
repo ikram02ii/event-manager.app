@@ -32,10 +32,10 @@ export default function Home() {
       <nav className="fixed top-0 left-0 right-0 z-50 glass-panel border-t-0 border-l-0 border-r-0 border-b border-white/10 rounded-none px-4 lg:px-6 py-3 flex items-center justify-between">
         <div className="flex items-center gap-2">
           <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center flex-shrink-0">
-            <span className="text-white font-display font-black text-xl leading-none">L</span>
+            <span className="text-white font-display font-black text-xl leading-none">P</span>
           </div>
           <div className="hidden lg:block">
-            <h1 className="font-bold text-lg leading-tight">LOL AI Experience Hub</h1>
+            <h1 className="font-bold text-lg leading-tight">PSC</h1>
             <p className="text-[10px] text-gray-400 uppercase tracking-widest">Concept Demo Platform</p>
           </div>
         </div>
@@ -98,7 +98,7 @@ export default function Home() {
 
       <footer className="border-t border-white/10 py-8 text-center text-gray-500 text-sm glass-panel rounded-none">
         <p>Concept demo using mock data for presentation purposes only.</p>
-        <p className="mt-2 text-xs">Designed for LOL Asia. Powered by AI.</p>
+        <p className="mt-2 text-xs">Designed for PSC. Powered by AI.</p>
       </footer>
     </div>
   );

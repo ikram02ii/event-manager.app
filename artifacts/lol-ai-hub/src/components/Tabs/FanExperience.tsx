@@ -144,7 +144,7 @@ export function FanExperience() {
                     <Sparkles className="w-5 h-5 text-white" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-white">LOL Concierge</h3>
+                    <h3 className="font-bold text-white">PSC Concierge</h3>
                     <p className="text-xs text-green-400">Online • AI Powered</p>
                   </div>
                 </div>
